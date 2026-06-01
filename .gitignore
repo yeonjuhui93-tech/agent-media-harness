@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Job artifacts: keep templates, not generated media.
+jobs/*
+!jobs/.gitkeep
+
+# Local media/log outputs.
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.aac
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.log
+*.tmp
+
+# Secrets / local credentials.
+.env
+.env.*
+*.pem
+*.key
+*.token
+*cookie*
+*session*

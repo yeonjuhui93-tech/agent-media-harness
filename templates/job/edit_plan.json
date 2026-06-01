@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "slug": "{{slug}}",
+  "created_at": "{{created_at}}",
+  "source": {
+    "raw_videos": [],
+    "raw_audios": [],
+    "raw_images": []
+  },
+  "cuts": [],
+  "subtitles": [],
+  "lower_thirds": [],
+  "title": null,
+  "color": null,
+  "audio": {
+    "music": null,
+    "sfx": [],
+    "silence_trim_ms": null
+  },
+  "effects": [],
+  "constraints": {
+    "aspect_ratio": "9:16",
+    "safe_area_required": true,
+    "subtitle_max_chars": 32,
+    "avoid_baked_final_as_source": true,
+    "min_silence_trim_ms": 20
+  },
+  "render_targets": [
+    {
+      "name": "preview",
+      "path": null,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "audio_required": true,
+      "min_duration_s": null,
+      "max_duration_s": null
+    }
+  ],
+  "capcut_draft": {
+    "path": null,
+    "expect_scale": null,
+    "forbid_baked_final": false
+  },
+  "notes": ""
+}

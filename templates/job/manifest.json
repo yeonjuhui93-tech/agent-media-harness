@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "slug": "{{slug}}",
+  "created_at": "{{created_at}}",
+  "owner": null,
+  "status": "open",
+  "inputs": [],
+  "outputs": [],
+  "extra_dirs": [],
+  "verified_at": null,
+  "verify_report": "verify_report.json"
+}

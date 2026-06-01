@@ -1,0 +1,24 @@
+[project]
+name = "agent-media-harness"
+version = "0.1.0"
+description = "Dependency-light job harness and verification scripts for AI-assisted media workflows"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "agent-media-harness contributors" }]
+keywords = ["media", "video", "agents", "verification", "ffmpeg", "capcut"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
