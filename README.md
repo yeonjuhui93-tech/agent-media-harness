@@ -36,6 +36,22 @@ python scripts/verify_capcut_draft.py path/to/draft_dir --report tmp/draft_repor
 python scripts/verify_job.py jobs/<job-id>
 ```
 
+## Privacy guard before publishing
+
+Run this before commits or pushes:
+
+```bash
+python scripts/privacy_scan.py
+```
+
+For local pre-commit protection:
+
+```bash
+git config core.hooksPath .githooks
+```
+
+The scan blocks common private paths, secret-like assignments, sensitive filenames, and optional local denylist entries. Put machine- or user-specific strings in `.privacy-denylist.local`; that file is ignored by Git.
+
 ## Requirements
 
 - Python 3.9+

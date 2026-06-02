@@ -30,6 +30,7 @@ jobs/*
 # Secrets / local credentials.
 .env
 .env.*
+.privacy-denylist.local
 *.pem
 *.key
 *.token

@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+set -eu
+python scripts/privacy_scan.py --staged-only
+python -m py_compile scripts/*.py
+python -m pytest -q
